@@ -86,23 +86,7 @@ if (!defined('UPLOADS_URL')) {
 // If you decide to centralize them here, uncomment and use these.
 // Make sure to remove or adjust them in database.php if you define them here.
 
-/*
-if (!defined('DB_HOST')) {
-    define('DB_HOST', 'localhost');
-}
-if (!defined('DB_NAME')) {
-    define('DB_NAME', 'biaedu_webportal');
-}
-if (!defined('DB_USER')) {
-    define('DB_USER', 'biaedu_webportal');
-}
-if (!defined('DB_PASS')) {
-    define('DB_PASS', 'MyWebportal@2025'); // Replace with your actual password
-}
-if (!defined('DB_CHARSET')) {
-    define('DB_CHARSET', 'utf8mb4');
-}
-*/
+
 
 // --- Other Global Settings ---
 
